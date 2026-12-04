@@ -1,0 +1,25 @@
+class Solution {
+     boolean isPowerOfTwo(int n) {
+       if(n<=0) return false;
+      return ((n & (n-1)) == 0);
+    }
+       boolean isSquare(int n){
+        if(n<0) return false;
+     long root = (long)(Math.sqrt(n));
+     return (root*root == n);
+   }
+     boolean isPowerOfFour(int n) {
+       return isPowerOfTwo(n) && isSquare(n);
+    }
+}
+
+
+// class Solution {
+//     public boolean isPowerOfFour(int n) {
+//      if(n < 1) return false;
+//     if(n == 0  || n == 3) return false;
+//      if(n==1 || n==4) return true;
+//      if(n%4 != 0) return false;
+//      return isPowerOfFour(n/4);
+//     }
+// }
